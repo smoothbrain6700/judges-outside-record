@@ -1,0 +1,299 @@
+[
+ {
+  "title": "Confronting Supreme Court Fact Finding",
+  "author": "Allison Orr Larsen",
+  "publication": "98 Virginia Law Review 1255",
+  "year": 2012,
+  "url": "https://virginialawreview.org/wp-content/uploads/2020/12/1255.pdf",
+  "summary": "Defines 'in-house' fact finding (authorities not found in party or amicus briefs or the joint record). Finds over 100 examples in 15 years, and that about 60% of the most salient 2000-2010 decisions relied on in-house research at least once. Warns about mistakes, Google 'filter bubble' bias, and notice and legitimacy problems. Examples include Graham v. Florida, Brown v. EMA, Baze, Kennedy v. Louisiana, and Breyer's Safeco oral argument. Article page: https://virginialawreview.org/articles/confronting-supreme-court-fact-finding/ (dated Sept 7, 2013 on the site; volume year 2012).",
+  "kind": "academic"
+ },
+ {
+  "title": "The Trouble with Amicus Facts",
+  "author": "Allison Orr Larsen",
+  "publication": "100 Virginia Law Review 1757",
+  "year": 2014,
+  "url": "https://virginialawreview.org/wp-content/uploads/2020/12/Larsen%5FBook.pdf",
+  "summary": "Finds the Court cited factual claims from amicus briefs 124 times over the 2008-2013 terms, some backed by blogs, emails or nothing. Leading examples are Kirtsaeng (the 200 million books figure traced to a librarian's blog post) and NASA v. Nelson (the 88% background-check figure). Article page: https://virginialawreview.org/articles/trouble-amicus-facts/",
+  "kind": "academic"
+ },
+ {
+  "title": "Factual Precedents",
+  "author": "Allison Orr Larsen",
+  "publication": "162 University of Pennsylvania Law Review 59",
+  "year": 2013,
+  "url": "https://scholarship.law.upenn.edu/penn_law_review/vol162/iss1/2/",
+  "summary": "Shows that lower courts treat generalized factual statements in Supreme Court opinions as binding 'factual precedents' (e.g., the 'frightening and high' recidivism claim), and argues against the practice.",
+  "kind": "academic"
+ },
+ {
+  "title": "Seeking Facts, Justices Settle for What Briefs Tell Them (print/online alt. headline: 'Facts Come To Justices From Briefs, But with What Effect?')",
+  "author": "Adam Liptak",
+  "publication": "The New York Times",
+  "year": 2014,
+  "url": "https://www.nytimes.com/2014/09/02/us/politics/the-dubious-sources-of-some-supreme-court-facts.html",
+  "summary": "Sidebar column (Sept. 1, 2014) on Larsen's amicus-facts research: 124 citations over 2008-2013, only 28% answered by a party, and examples such as NASA v. Nelson. NYT blocks automated fetch. The full text was verified via a university mirror: https://s2.smu.edu/jkobylka/SC%20Coverage/2014%20Term/Sept1.14-Facts.htm",
+  "kind": "press"
+ },
+ {
+  "title": "It's a Fact: Supreme Court Errors Aren't Hard to Find",
+  "author": "Ryan Gabrielson",
+  "publication": "ProPublica",
+  "year": 2017,
+  "url": "https://www.propublica.org/article/supreme-court-errors-are-not-hard-to-find",
+  "summary": "Published Oct. 17, 2017, not 2014. Reviewed 83 randomly chosen majority opinions from 2011-2015; 24 had legislative facts and 7 contained errors. Covers Alito's 88% figure in NASA v. Nelson, Roberts' Shelby County chart (Hispanics counted as white), Kennedy in Arizona v. U.S. (Maricopa crime figure), Windsor (first cousins), and Kagan in Florida v. Harris. Notes that some errors 'were introduced by individual justices apparently doing their own research'.",
+  "kind": "press"
+ },
+ {
+  "title": "Legal Footnote: You Have to Look Hard to See the Supreme Court Correct Its Mistakes",
+  "author": "Ryan Gabrielson",
+  "publication": "ProPublica",
+  "year": 2017,
+  "url": "https://www.propublica.org/article/legal-footnote-you-have-to-look-hard-to-see-the-supreme-court-correct-its-mistakes",
+  "summary": "Companion piece on how the Court quietly revises opinions after errors are found. Draws on Richard Lazarus's 2014 study of post-release opinion changes.",
+  "kind": "press"
+ },
+ {
+  "title": "Did the Supreme Court Base a Ruling on a Myth?",
+  "author": "Adam Liptak",
+  "publication": "The New York Times",
+  "year": 2017,
+  "url": "https://www.nytimes.com/2017/03/06/us/politics/supreme-court-repeat-sex-offenders.html",
+  "summary": "Traces the 'frightening and high' recidivism language in McKune v. Lile and Smith v. Doe to an unsourced 1986 Psychology Today article. NYT blocks automated fetch; existence confirmed via search.",
+  "kind": "press"
+ },
+ {
+  "title": "'Frightening and High': The Supreme Court's Crucial Mistake About Sex Crime Statistics",
+  "author": "Ira Mark Ellman & Tara Ellman",
+  "publication": "30 Constitutional Commentary",
+  "year": 2015,
+  "url": "https://journals.law.umn.edu/concomm/vol30/iss3/frightening-and-high-the-supreme-courts-crucial-mistake-about-sex-crime-statistics",
+  "summary": "Scholarly debunking of the 80% recidivism figure that Kennedy relied on in McKune and Smith v. Doe.",
+  "kind": "academic"
+ },
+ {
+  "title": "Courts Turn to Wikipedia, but Selectively",
+  "author": "Noam Cohen",
+  "publication": "The New York Times",
+  "year": 2007,
+  "url": "https://www.nytimes.com/2007/01/29/technology/29wikipedia.html",
+  "summary": "Jan. 29, 2007. Reports that more than 100 rulings since 2004 cited Wikipedia, including 13 from circuit courts, usually for background. The Court of Federal Claims reversed a vaccine special master who relied on Wikipedia. NYT blocks fetch; verified via search and Stanford Law's press listing: https://law.stanford.edu/press/courts-turn-to-wikipedia-but-selectively/",
+  "kind": "press"
+ },
+ {
+  "title": "The Citation of Wikipedia in Judicial Opinions",
+  "author": "Lee F. Peoples",
+  "publication": "12 Yale Journal of Law & Technology 1",
+  "year": 2009,
+  "url": "https://digitalcommons.law.yale.edu/yjolt/vol12/iss1/1",
+  "summary": "First comprehensive study of judicial Wikipedia citations and their risks. The URL comes from search results only: the site returned 403 to curl and 504 to WebFetch, so it is unverified.",
+  "kind": "academic"
+ },
+ {
+  "title": "The Adversarial Myth: Appellate Court Extra-Record Factfinding",
+  "author": "Brianne J. Gorod",
+  "publication": "61 Duke Law Journal 1",
+  "year": 2011,
+  "url": "https://scholarship.law.duke.edu/dlj/vol61/iss1/1/",
+  "summary": "Argues that appellate courts, especially the Supreme Court, often rely on their own research and untested amicus facts (e.g., in Citizens United), so the adversarial ideal is partly a myth. Proposes reforms for testing legislative facts.",
+  "kind": "academic"
+ },
+ {
+  "title": "The Curious Appellate Judge: Ethical Limits on Independent Research",
+  "author": "Elizabeth G. Thornburg",
+  "publication": "28 Review of Litigation 131",
+  "year": 2008,
+  "url": "https://www.appellateacademy.org/wp-content/uploads/2023/01/2008_2009.pdf",
+  "summary": "Analyzes the ethical rules (Model Code Rule 2.9(C)) and the adjudicative/legislative fact divide for judges' independent Internet research. Recommends either disclosure with a chance to respond, or prohibition. The first page of the PDF was checked; it begins at p.131.",
+  "kind": "academic"
+ },
+ {
+  "title": "Nonlegal Information and the Delegalization of Law",
+  "author": "Frederick Schauer & Virginia J. Wise",
+  "publication": "29 Journal of Legal Studies 495",
+  "year": 2000,
+  "url": "https://chicagounbound.uchicago.edu/jls/vol29/iss2/10",
+  "summary": "Empirical study of rising citation of newspapers, magazines and general books in judicial opinions as such information became cheaper to access.",
+  "kind": "academic"
+ },
+ {
+  "title": "ABA Formal Opinion 478: Independent Factual Research by Judges Via the Internet",
+  "author": "ABA Standing Committee on Ethics and Professional Responsibility",
+  "publication": "American Bar Association",
+  "year": 2017,
+  "url": "https://www.abajournal.com/images/main_images/FO_478_FINAL_12_07_17.pdf",
+  "summary": "Dec. 8, 2017. Judges may not independently investigate adjudicative facts online (Model Rule 2.9(C)) unless the facts are properly subject to judicial notice. Legal research and general education are allowed.",
+  "kind": "academic"
+ },
+ {
+  "title": "Briefing the Supreme Court: Promoting Science or Myth?",
+  "author": "Melissa Hamilton",
+  "publication": "Emory Law Journal Online",
+  "year": 2017,
+  "url": "https://scholarlycommons.law.emory.edu/elj-online/11/",
+  "summary": "Essay on Packingham v. North Carolina. Shows how state amici misrepresented the science on sex-offender risk, including recidivism claims.",
+  "kind": "academic"
+ },
+ {
+  "title": "In Conversation With Antonin Scalia",
+  "author": "Jennifer Senior",
+  "publication": "New York magazine",
+  "year": 2013,
+  "url": "https://nymag.com/news/features/antonin-scalia-2013-10/",
+  "summary": "Scalia describes his news diet: the WSJ and Washington Times, having dropped the 'shrilly liberal' Washington Post, and talk radio.",
+  "kind": "press"
+ },
+ {
+  "title": "Fact check: Sotomayor makes false claim about Covid-19's impact on children",
+  "author": "Daniel Dale",
+  "publication": "CNN",
+  "year": 2022,
+  "url": "https://www.cnn.com/2022/01/11/politics/fact-check-sotomayor-mandate-covid-dinner-gorsuch/index.html",
+  "summary": "Finds fewer than 5,000 children hospitalized when Sotomayor claimed over 100,000 in serious condition. Also addresses the Gorsuch transcript correction.",
+  "kind": "press"
+ },
+ {
+  "title": "Sloppy Arguments Over COVID Mandates at SCOTUS (UPDATED)",
+  "author": "Jonathan H. Adler",
+  "publication": "The Volokh Conspiracy (Reason)",
+  "year": 2022,
+  "url": "https://reason.com/volokh/2022/01/08/sloppy-arguments-over-covid-mandates-at-scotus/",
+  "summary": "Flags factual errors at the OSHA/CMS arguments. Its update notes the corrected Gorsuch transcript ('hundreds, thousands').",
+  "kind": "press"
+ },
+ {
+  "title": "Posner cites in-chambers donning and doffing experiment; dissenter is 'startled, to say the least'",
+  "author": "Debra Cassens Weiss",
+  "publication": "ABA Journal",
+  "year": 2014,
+  "url": "https://www.abajournal.com/news/article/posner_cites_in-chambers_donning_and_doffing_experiment_dissenter_is_startl",
+  "summary": "Coverage of Mitchell v. JCG Industries.",
+  "kind": "press"
+ },
+ {
+  "title": "Dissenter blasts Posner's Internet research in inmate's suit over acid reflux treatment",
+  "author": "Debra Cassens Weiss",
+  "publication": "ABA Journal",
+  "year": 2015,
+  "url": "https://www.abajournal.com/news/article/posners_internet_research_in_inmates_gerd_suit_leads_to_sparring_in_7th_cir",
+  "summary": "Coverage of Rowe v. Gibson and Judge Hamilton's dissent.",
+  "kind": "press"
+ },
+ {
+  "title": "Posner vs. Hamilton on Google-Happy Judges",
+  "author": "Stanford Law and Biosciences Blog",
+  "publication": "Stanford Law School",
+  "year": 2015,
+  "url": "https://law.stanford.edu/2015/09/14/posner-vs-hamilton-on-google-happy-judges/",
+  "summary": "Analysis of the Rowe v. Gibson debate over appellate internet research and judicial notice.",
+  "kind": "press"
+ },
+ {
+  "title": "Judicial Fact Finding Run Amok: Judge Posner's Judicial Fashion Shows",
+  "author": "Josh Blackman",
+  "publication": "JoshBlackman.com",
+  "year": 2014,
+  "url": "https://joshblackman.com/blog/2014/03/21/judicial-fact-finding-ron-amok-judge-posners-judicial-fashion-shows/",
+  "summary": "Critique of the in-chambers experiment in Mitchell v. JCG.",
+  "kind": "press"
+ },
+ {
+  "title": "Get in that Chicken Suit! The Role of Facts Outside the Court Record in Appellate Review",
+  "author": "HeplerBroom LLC",
+  "publication": "HeplerBroom blog",
+  "year": null,
+  "url": "https://heplerbroom.com/blog/get-in-that-chicken-suit-the-role-of-facts-outside-the-court-record-in-appellate-review/",
+  "summary": "Ties Mitchell to Posner's 'background facts' theory in Reflections on Judging (2013).",
+  "kind": "press"
+ },
+ {
+  "title": "Letter to Clerk re Clarification of AAMC Brief (SFFA v. Harvard/UNC)",
+  "author": "Counsel for Association of American Medical Colleges",
+  "publication": "Supreme Court docket No. 21-707",
+  "year": 2023,
+  "url": "https://www.supremecourt.gov/DocketPDF/21/21-707/270629/20230707164948266_July%207%202023%20Letter%20to%20Clerk%20re%20Clarification%20of%20AAMC%20Brief%20in%20Nos.%2020-1199%20et%20al.pdf",
+  "summary": "AAMC concedes its 'more than doubles the likelihood that the baby will live' summary, which Justice Jackson repeated, misstated the Greenwood study.",
+  "kind": "press"
+ },
+ {
+  "title": "Ted Frank on Justice Jackson's Dubious Claim about Infant Mortality among Black Americans",
+  "author": "David Bernstein (summarizing Ted Frank, WSJ)",
+  "publication": "The Volokh Conspiracy (Reason)",
+  "year": 2023,
+  "url": "https://reason.com/volokh/2023/07/06/ted-frank-on-justice-jacksons-dubious-claim-about-infant-mortality-among-black-americans/",
+  "summary": "Critique of the SFFA dissent statistic.",
+  "kind": "press"
+ },
+ {
+  "title": "Unpacking the flawed science cited in the Texas abortion pill ruling",
+  "author": "Lauren Weber, Laurie McGinley, David Ovalle, Frances Stead Sellers",
+  "publication": "The Washington Post",
+  "year": 2023,
+  "url": "https://www.washingtonpost.com/health/2023/04/13/abortion-pill-safety/",
+  "summary": "Says Judge Kacsmaryk's ruling 'cites research based on anonymous blog posts, cherry-picks statistics', and ignores safety studies.",
+  "kind": "press"
+ },
+ {
+  "title": "Appeals court smacks down judge for relying on Wikipedia",
+  "author": "Ars Technica",
+  "publication": "Ars Technica",
+  "year": 2008,
+  "url": "https://arstechnica.com/tech-policy/2008/09/appeals-court-smacks-down-judge-for-relying-on-wikipedia/",
+  "summary": "Coverage of Badasa v. Mukasey (8th Cir. 2008).",
+  "kind": "press"
+ },
+ {
+  "title": "Second Circuit: Judge's Google search of rain hats not reversible error (U.S. v. Bari)",
+  "author": "EvidenceProf Blog (Colin Miller)",
+  "publication": "EvidenceProf Blog",
+  "year": 2010,
+  "url": "https://www.evidenceprofblog.com/2010/03/605us-v-bari-f3d-2010-wl-1006555ca2-ny2010/",
+  "summary": "Analysis of Rule 201/605 issues in Judge Chin's Google search. The title is paraphrased; the author is Colin Miller per the page byline.",
+  "kind": "press"
+ },
+ {
+  "title": "Not best of times for US - Supreme Court Justice Ginsburg",
+  "author": "BBC News",
+  "publication": "BBC",
+  "year": 2017,
+  "url": "https://www.bbc.com/news/world-us-canada-39065535",
+  "summary": "Ginsburg says she reads the Washington Post and the New York Times every day.",
+  "kind": "press"
+ },
+ {
+  "title": "'Assault Weapon' Myths Figured Prominently in the SCOTUS Arguments About AR-15 Bans",
+  "author": "Jacob Sullum",
+  "publication": "Reason",
+  "year": 2026,
+  "url": "https://reason.com/2026/12/03/assault-weapon-myths-figured-prominently-in-the-scotus-arguments-about-ar-15-bans/",
+  "summary": "Dec. 3, 2026. Reports Justice Sotomayor's Dec. 2 remark in Khaya v. Cook County that AR-15 hunting is 'not for meals' because 'the gun pulverizes whatever it hits,' and recounts Peter Patterson's correction that typical AR-15s are 'relatively underpowered' compared with traditional hunting rifles. Treats the remark as 'widespread confusion' about banned rifles.",
+  "kind": "press"
+ },
+ {
+  "title": "Factual Clarifications in Khaya v. Cook County",
+  "author": "David Kopel (with Greg Wallace)",
+  "publication": "The Volokh Conspiracy (Reason)",
+  "year": 2026,
+  "url": "https://reason.com/volokh/2026/12/02/factual-clarifications-in-khaya-v-cook-county/",
+  "summary": "Posted Dec. 2, 2026, before or around argument. Quotes Cook County's brief (p. 55) claiming AR-15 ammunition causes 'bloodshot or shredding' and contaminates flesh, and argues state hunting restrictions actually exclude .223/5.56 as too small for large game, not too destructive.",
+  "kind": "press"
+ },
+ {
+  "title": "The Latest: Supreme Court seems split on whether to strike down assault weapons bans",
+  "author": "Associated Press (via WTOP)",
+  "publication": "WTOP / AP",
+  "year": 2026,
+  "url": "https://wtop.com/national/2026/12/the-latest-supreme-court-will-hear-assault-weapons-ban-case/",
+  "summary": "AP live blog, Dec. 2, 2026, 12:58 p.m. Quotes Sotomayor's hunting exchange, with some paraphrase ('So, it's just sport for hunting pursuits'). The AP live page itself returned 403 to automated fetch; this WTOP reprint returned 200.",
+  "kind": "press"
+ },
+ {
+  "title": "Sotomayor's Claim That AR-15s 'Pulverize Whatever They Hit' Falls Apart Under Scrutiny",
+  "author": "Duncan Johnson",
+  "publication": "AmmoLand",
+  "year": 2026,
+  "url": "https://www.ammoland.com/2026/12/sotomayors-claim-that-ar-15s-pulverize-whatever-they-hit-falls-apart-under-scrutiny/",
+  "summary": "Dec. 4, 2026. Calls the 'pulverizes' claim scientifically inaccurate; notes it resembles, but goes beyond, Cook County's brief (pp. 54-55) and the Yurgealitis expert report in the district-court record. Explains many state restrictions are minimum-caliber rules.",
+  "kind": "press"
+ }
+]

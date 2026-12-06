@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<title>Judges Outside the Record</title>
+</head>
+<body>
+<a class="skip-link" href="#results">Skip to results</a>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-title"><a href="index.html" data-content="siteTitle">Judges Outside the Record</a></p>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Cases</a>
+      <a href="further-reading.html">Further Reading</a>
+    </nav>
+    <p class="site-subtitle" data-content="subtitle">When federal judges did their own research or cited the news</p>
+  </div>
+</header>
+<main id="main">
+  <section class="intro" aria-labelledby="intro-title">
+    <h1 id="intro-title" data-content="introTitle"></h1>
+    <p id="intro-text"></p>
+    <details id="legend" class="legend"></details>
+  </section>
+  <noscript><p data-testid="noscript">This list needs JavaScript to load. Please turn it on and reload.</p></noscript>
+  <div class="layout">
+    <div id="toolbar" class="toolbar" role="search" aria-label="Search and sort"></div>
+    <aside id="filter-panel" class="filters" aria-label="Filters"></aside>
+    <section id="results" class="results" tabindex="-1" aria-label="Results"></section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap"><p><span data-content="footer">Data from public sources.</span> <a href="https://github.com/smoothbrain6700/judges-outside-record" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p></div>
+</footer>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

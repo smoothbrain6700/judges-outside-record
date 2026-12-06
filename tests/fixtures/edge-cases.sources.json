@@ -1,0 +1,51 @@
+[
+ {
+  "title": "",
+  "author": "A",
+  "publication": "P",
+  "year": 2020,
+  "url": "https://www.example.test/a",
+  "summary": "Missing title"
+ },
+ {
+  "title": "No url",
+  "author": "A",
+  "publication": "P",
+  "year": 2020,
+  "url": null,
+  "summary": "S"
+ },
+ {
+  "title": "Bad url",
+  "author": "A",
+  "publication": "P",
+  "year": 2020,
+  "url": "javascript:alert(1)",
+  "summary": "S"
+ },
+ {
+  "title": "No year",
+  "author": "A",
+  "publication": "P",
+  "year": null,
+  "url": "https://example.test/b",
+  "summary": "S"
+ },
+ {
+  "title": "Blank summary",
+  "author": "A",
+  "publication": "P",
+  "year": 2019,
+  "url": "https://example.test/c",
+  "summary": "  "
+ },
+ {
+  "title": "Fine",
+  "author": "A",
+  "publication": "P",
+  "year": 2021,
+  "url": "https://example.test/d",
+  "summary": "Visit https://example.test/not-a-link for more.",
+  "kind": "press"
+ }
+]

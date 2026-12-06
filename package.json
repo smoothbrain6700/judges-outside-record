@@ -1,0 +1,18 @@
+{
+  "name": "judges-outside-record",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static site listing documented cases where federal judges used research or news outside the case record.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"tests/unit/*.test.mjs\"",
+    "e2e": "playwright test -c tests/e2e/playwright.config.mjs",
+    "serve": "node scripts/serve.mjs",
+    "check": "node scripts/check-size.mjs && node scripts/check-deps.mjs && node scripts/scan-secrets.mjs && node scripts/validate-data.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@playwright/test": "^1.49.0"
+  }
+}

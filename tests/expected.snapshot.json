@@ -1,0 +1,1531 @@
+{
+ "generatedFrom": {
+  "entriesSha256": "bd83ce4c9edb176f005fad7a8dcaa7ca89790a953e11360e4c81838dc9e1d65e",
+  "sourcesSha256": "f28006211dd2d028902c3f47e26aa542e6a1cb77d2cbbc6915b5214a5535effc"
+ },
+ "entryCount": 50,
+ "sourceCount": 33,
+ "ids": [
+  "J001",
+  "J002",
+  "J003",
+  "J004",
+  "J005",
+  "J006",
+  "J007",
+  "J008",
+  "J009",
+  "J010",
+  "J011",
+  "J012",
+  "J013",
+  "J014",
+  "J015",
+  "J016",
+  "J017",
+  "J018",
+  "J019",
+  "J020",
+  "J021",
+  "J022",
+  "J023",
+  "J024",
+  "J025",
+  "J026",
+  "J027",
+  "J028",
+  "J029",
+  "J030",
+  "J031",
+  "J032",
+  "J033",
+  "J034",
+  "J035",
+  "J036",
+  "J037",
+  "J038",
+  "J039",
+  "J040",
+  "J041",
+  "J042",
+  "J043",
+  "J044",
+  "J045",
+  "J046",
+  "J047",
+  "J048",
+  "J049",
+  "J050"
+ ],
+ "idsDefaultOrder": [
+  "J049",
+  "J047",
+  "J048",
+  "J050",
+  "J036",
+  "J035",
+  "J034",
+  "J043",
+  "J033",
+  "J032",
+  "J031",
+  "J030",
+  "J029",
+  "J045",
+  "J020",
+  "J028",
+  "J005",
+  "J038",
+  "J039",
+  "J040",
+  "J023",
+  "J037",
+  "J019",
+  "J046",
+  "J022",
+  "J044",
+  "J024",
+  "J017",
+  "J018",
+  "J003",
+  "J021",
+  "J002",
+  "J004",
+  "J016",
+  "J041",
+  "J006",
+  "J007",
+  "J009",
+  "J042",
+  "J015",
+  "J010",
+  "J001",
+  "J008",
+  "J012",
+  "J011",
+  "J027",
+  "J014",
+  "J013",
+  "J026",
+  "J025"
+ ],
+ "noQuoteIds": [
+  "J004",
+  "J010",
+  "J012",
+  "J025",
+  "J026",
+  "J029",
+  "J043",
+  "J046"
+ ],
+ "noCitationIds": [
+  "J044",
+  "J045",
+  "J046"
+ ],
+ "emptySecondaryIds": [
+  "J018",
+  "J023",
+  "J028",
+  "J029",
+  "J031",
+  "J035",
+  "J036",
+  "J040",
+  "J045",
+  "J046",
+  "J049"
+ ],
+ "flaggedIds": [
+  "J011",
+  "J020",
+  "J021",
+  "J023",
+  "J034",
+  "J036",
+  "J037",
+  "J043",
+  "J048"
+ ],
+ "uncertainIds": [
+  "J043"
+ ],
+ "amicusIds": [
+  "J011",
+  "J020",
+  "J021",
+  "J023",
+  "J034",
+  "J036",
+  "J037",
+  "J048"
+ ],
+ "cardAnchors": 162,
+ "sourceAnchors": 33,
+ "distinctYears": [
+  2001,
+  2002,
+  2003,
+  2005,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2025,
+  2026
+ ],
+ "yearMin": 2001,
+ "yearMax": 2026,
+ "judgeOrder": [
+  "samuel-alito",
+  "stephen-breyer",
+  "denny-chin",
+  "steven-m-colloton",
+  "ruth-bader-ginsburg",
+  "neil-gorsuch",
+  "ketanji-brown-jackson",
+  "matthew-j-kacsmaryk",
+  "brett-kavanaugh",
+  "anthony-kennedy",
+  "richard-a-posner",
+  "john-g-roberts-jr",
+  "antonin-scalia",
+  "sonia-sotomayor",
+  "john-paul-stevens",
+  "clarence-thomas"
+ ],
+ "judgeCount": 16,
+ "facetCounts": {
+  "court": {
+   "scotus": 43,
+   "ca7": 4,
+   "d-southern-new-york": 1,
+   "ca8": 1,
+   "d-northern-texas": 1
+  },
+  "courtGroup": {
+   "scotus": 43,
+   "appeals": 5,
+   "district": 2
+  },
+  "judge": {
+   "stephen-breyer": 8,
+   "samuel-alito": 3,
+   "clarence-thomas": 4,
+   "antonin-scalia": 5,
+   "anthony-kennedy": 8,
+   "ruth-bader-ginsburg": 2,
+   "john-g-roberts-jr": 2,
+   "john-paul-stevens": 1,
+   "sonia-sotomayor": 5,
+   "brett-kavanaugh": 1,
+   "neil-gorsuch": 2,
+   "ketanji-brown-jackson": 2,
+   "richard-a-posner": 4,
+   "denny-chin": 1,
+   "steven-m-colloton": 1,
+   "matthew-j-kacsmaryk": 1
+  },
+  "pres": {
+   "bill-clinton": 11,
+   "george-w-bush": 6,
+   "george-h-w-bush": 4,
+   "ronald-reagan": 17,
+   "gerald-ford": 1,
+   "barack-obama": 5,
+   "donald-trump": 4,
+   "joe-biden": 2
+  },
+  "conf": {
+   "verified": 36,
+   "partially_verified": 13,
+   "uncertain": 1
+  },
+  "year": {
+   "2001": 2,
+   "2002": 1,
+   "2003": 1,
+   "2005": 1,
+   "2007": 4,
+   "2008": 6,
+   "2009": 1,
+   "2010": 1,
+   "2011": 4,
+   "2012": 3,
+   "2013": 5,
+   "2014": 3,
+   "2015": 2,
+   "2016": 1,
+   "2017": 2,
+   "2019": 1,
+   "2020": 1,
+   "2021": 1,
+   "2022": 2,
+   "2023": 3,
+   "2025": 1,
+   "2026": 4
+  }
+ },
+ "distinctUrls": 97,
+ "longestNotes": {
+  "id": "J047",
+  "length": 1368
+ },
+ "sourcesOrder": [
+  "'Assault Weapon' Myths Figured Prominently in the SCOTUS Arguments About AR-15 Bans",
+  "Factual Clarifications in Khaya v. Cook County",
+  "Sotomayor's Claim That AR-15s 'Pulverize Whatever They Hit' Falls Apart Under Scrutiny",
+  "The Latest: Supreme Court seems split on whether to strike down assault weapons bans",
+  "Letter to Clerk re Clarification of AAMC Brief (SFFA v. Harvard/UNC)",
+  "Ted Frank on Justice Jackson's Dubious Claim about Infant Mortality among Black Americans",
+  "Unpacking the flawed science cited in the Texas abortion pill ruling",
+  "Fact check: Sotomayor makes false claim about Covid-19's impact on children",
+  "Sloppy Arguments Over COVID Mandates at SCOTUS (UPDATED)",
+  "ABA Formal Opinion 478: Independent Factual Research by Judges Via the Internet",
+  "Briefing the Supreme Court: Promoting Science or Myth?",
+  "Did the Supreme Court Base a Ruling on a Myth?",
+  "It's a Fact: Supreme Court Errors Aren't Hard to Find",
+  "Legal Footnote: You Have to Look Hard to See the Supreme Court Correct Its Mistakes",
+  "Not best of times for US - Supreme Court Justice Ginsburg",
+  "'Frightening and High': The Supreme Court's Crucial Mistake About Sex Crime Statistics",
+  "Dissenter blasts Posner's Internet research in inmate's suit over acid reflux treatment",
+  "Posner vs. Hamilton on Google-Happy Judges",
+  "Judicial Fact Finding Run Amok: Judge Posner's Judicial Fashion Shows",
+  "Posner cites in-chambers donning and doffing experiment; dissenter is 'startled, to say the least'",
+  "Seeking Facts, Justices Settle for What Briefs Tell Them (print/online alt. headline: 'Facts Come To Justices From Briefs, But with What Effect?')",
+  "The Trouble with Amicus Facts",
+  "Factual Precedents",
+  "In Conversation With Antonin Scalia",
+  "Confronting Supreme Court Fact Finding",
+  "The Adversarial Myth: Appellate Court Extra-Record Factfinding",
+  "Second Circuit: Judge's Google search of rain hats not reversible error (U.S. v. Bari)",
+  "The Citation of Wikipedia in Judicial Opinions",
+  "Appeals court smacks down judge for relying on Wikipedia",
+  "The Curious Appellate Judge: Ethical Limits on Independent Research",
+  "Courts Turn to Wikipedia, but Selectively",
+  "Nonlegal Information and the Delegalization of Law",
+  "Get in that Chicken Suit! The Role of Facts Outside the Court Record in Appellate Review"
+ ],
+ "sourceKinds": {
+  "academic": 10,
+  "press": 23
+ },
+ "scenarios": [
+  {
+   "name": "all",
+   "params": {},
+   "ids": [
+    "J049",
+    "J047",
+    "J048",
+    "J050",
+    "J036",
+    "J035",
+    "J034",
+    "J043",
+    "J033",
+    "J032",
+    "J031",
+    "J030",
+    "J029",
+    "J045",
+    "J020",
+    "J028",
+    "J005",
+    "J038",
+    "J039",
+    "J040",
+    "J023",
+    "J037",
+    "J019",
+    "J046",
+    "J022",
+    "J044",
+    "J024",
+    "J017",
+    "J018",
+    "J003",
+    "J021",
+    "J002",
+    "J004",
+    "J016",
+    "J041",
+    "J006",
+    "J007",
+    "J009",
+    "J042",
+    "J015",
+    "J010",
+    "J001",
+    "J008",
+    "J012",
+    "J011",
+    "J027",
+    "J014",
+    "J013",
+    "J026",
+    "J025"
+   ]
+  },
+  {
+   "name": "court scotus",
+   "params": {
+    "court": [
+     "scotus"
+    ]
+   },
+   "ids": [
+    "J049",
+    "J047",
+    "J048",
+    "J050",
+    "J036",
+    "J035",
+    "J034",
+    "J033",
+    "J032",
+    "J031",
+    "J030",
+    "J029",
+    "J045",
+    "J020",
+    "J028",
+    "J005",
+    "J023",
+    "J037",
+    "J019",
+    "J022",
+    "J044",
+    "J024",
+    "J017",
+    "J018",
+    "J003",
+    "J021",
+    "J002",
+    "J004",
+    "J016",
+    "J006",
+    "J007",
+    "J009",
+    "J015",
+    "J010",
+    "J001",
+    "J008",
+    "J012",
+    "J011",
+    "J027",
+    "J014",
+    "J013",
+    "J026",
+    "J025"
+   ]
+  },
+  {
+   "name": "court ca7",
+   "params": {
+    "court": [
+     "ca7"
+    ]
+   },
+   "ids": [
+    "J038",
+    "J039",
+    "J040",
+    "J046"
+   ]
+  },
+  {
+   "name": "court ca8",
+   "params": {
+    "court": [
+     "ca8"
+    ]
+   },
+   "ids": [
+    "J042"
+   ]
+  },
+  {
+   "name": "court d-northern-texas",
+   "params": {
+    "court": [
+     "d-northern-texas"
+    ]
+   },
+   "ids": [
+    "J043"
+   ]
+  },
+  {
+   "name": "court d-southern-new-york",
+   "params": {
+    "court": [
+     "d-southern-new-york"
+    ]
+   },
+   "ids": [
+    "J041"
+   ]
+  },
+  {
+   "name": "courts appeals group",
+   "params": {
+    "court": [
+     "ca7",
+     "ca8"
+    ]
+   },
+   "ids": [
+    "J038",
+    "J039",
+    "J040",
+    "J046",
+    "J042"
+   ]
+  },
+  {
+   "name": "district group",
+   "params": {
+    "court": [
+     "d-northern-texas",
+     "d-southern-new-york"
+    ]
+   },
+   "ids": [
+    "J043",
+    "J041"
+   ]
+  },
+  {
+   "name": "scotus + ca7",
+   "params": {
+    "court": [
+     "scotus",
+     "ca7"
+    ]
+   },
+   "ids": [
+    "J049",
+    "J047",
+    "J048",
+    "J050",
+    "J036",
+    "J035",
+    "J034",
+    "J033",
+    "J032",
+    "J031",
+    "J030",
+    "J029",
+    "J045",
+    "J020",
+    "J028",
+    "J005",
+    "J038",
+    "J039",
+    "J040",
+    "J023",
+    "J037",
+    "J019",
+    "J046",
+    "J022",
+    "J044",
+    "J024",
+    "J017",
+    "J018",
+    "J003",
+    "J021",
+    "J002",
+    "J004",
+    "J016",
+    "J006",
+    "J007",
+    "J009",
+    "J015",
+    "J010",
+    "J001",
+    "J008",
+    "J012",
+    "J011",
+    "J027",
+    "J014",
+    "J013",
+    "J026",
+    "J025"
+   ]
+  },
+  {
+   "name": "judge anthony-kennedy",
+   "params": {
+    "judge": [
+     "anthony-kennedy"
+    ]
+   },
+   "ids": [
+    "J020",
+    "J019",
+    "J017",
+    "J016",
+    "J015",
+    "J011",
+    "J014",
+    "J013"
+   ]
+  },
+  {
+   "name": "judge stephen-breyer",
+   "params": {
+    "judge": [
+     "stephen-breyer"
+    ]
+   },
+   "ids": [
+    "J005",
+    "J037",
+    "J002",
+    "J006",
+    "J007",
+    "J009",
+    "J001",
+    "J008"
+   ]
+  },
+  {
+   "name": "judge sonia-sotomayor",
+   "params": {
+    "judge": [
+     "sonia-sotomayor"
+    ]
+   },
+   "ids": [
+    "J047",
+    "J048",
+    "J050",
+    "J032",
+    "J028"
+   ]
+  },
+  {
+   "name": "judge john-g-roberts-jr",
+   "params": {
+    "judge": [
+     "john-g-roberts-jr"
+    ]
+   },
+   "ids": [
+    "J023",
+    "J022"
+   ]
+  },
+  {
+   "name": "kennedy + breyer",
+   "params": {
+    "judge": [
+     "anthony-kennedy",
+     "stephen-breyer"
+    ]
+   },
+   "ids": [
+    "J020",
+    "J005",
+    "J037",
+    "J019",
+    "J017",
+    "J002",
+    "J016",
+    "J006",
+    "J007",
+    "J009",
+    "J015",
+    "J001",
+    "J008",
+    "J011",
+    "J014",
+    "J013"
+   ]
+  },
+  {
+   "name": "pres ronald-reagan",
+   "params": {
+    "pres": [
+     "ronald-reagan"
+    ]
+   },
+   "ids": [
+    "J020",
+    "J038",
+    "J039",
+    "J040",
+    "J019",
+    "J046",
+    "J044",
+    "J017",
+    "J018",
+    "J016",
+    "J015",
+    "J010",
+    "J011",
+    "J027",
+    "J014",
+    "J013",
+    "J026"
+   ]
+  },
+  {
+   "name": "pres bill-clinton",
+   "params": {
+    "pres": [
+     "bill-clinton"
+    ]
+   },
+   "ids": [
+    "J045",
+    "J005",
+    "J037",
+    "J002",
+    "J041",
+    "J006",
+    "J007",
+    "J009",
+    "J001",
+    "J008",
+    "J012"
+   ]
+  },
+  {
+   "name": "pres george-w-bush",
+   "params": {
+    "pres": [
+     "george-w-bush"
+    ]
+   },
+   "ids": [
+    "J023",
+    "J022",
+    "J024",
+    "J003",
+    "J021",
+    "J042"
+   ]
+  },
+  {
+   "name": "pres barack-obama",
+   "params": {
+    "pres": [
+     "barack-obama"
+    ]
+   },
+   "ids": [
+    "J047",
+    "J048",
+    "J050",
+    "J032",
+    "J028"
+   ]
+  },
+  {
+   "name": "pres donald-trump",
+   "params": {
+    "pres": [
+     "donald-trump"
+    ]
+   },
+   "ids": [
+    "J035",
+    "J043",
+    "J033",
+    "J030"
+   ]
+  },
+  {
+   "name": "pres george-h-w-bush",
+   "params": {
+    "pres": [
+     "george-h-w-bush"
+    ]
+   },
+   "ids": [
+    "J036",
+    "J031",
+    "J029",
+    "J004"
+   ]
+  },
+  {
+   "name": "pres joe-biden",
+   "params": {
+    "pres": [
+     "joe-biden"
+    ]
+   },
+   "ids": [
+    "J049",
+    "J034"
+   ]
+  },
+  {
+   "name": "pres gerald-ford",
+   "params": {
+    "pres": [
+     "gerald-ford"
+    ]
+   },
+   "ids": [
+    "J025"
+   ]
+  },
+  {
+   "name": "reagan + trump",
+   "params": {
+    "pres": [
+     "ronald-reagan",
+     "donald-trump"
+    ]
+   },
+   "ids": [
+    "J035",
+    "J043",
+    "J033",
+    "J030",
+    "J020",
+    "J038",
+    "J039",
+    "J040",
+    "J019",
+    "J046",
+    "J044",
+    "J017",
+    "J018",
+    "J016",
+    "J015",
+    "J010",
+    "J011",
+    "J027",
+    "J014",
+    "J013",
+    "J026"
+   ]
+  },
+  {
+   "name": "obama + biden",
+   "params": {
+    "pres": [
+     "barack-obama",
+     "joe-biden"
+    ]
+   },
+   "ids": [
+    "J049",
+    "J047",
+    "J048",
+    "J050",
+    "J034",
+    "J032",
+    "J028"
+   ]
+  },
+  {
+   "name": "year 2008",
+   "params": {
+    "yfrom": 2008,
+    "yto": 2008
+   },
+   "ids": [
+    "J006",
+    "J007",
+    "J009",
+    "J042",
+    "J015",
+    "J010"
+   ]
+  },
+  {
+   "name": "years 2007-2013",
+   "params": {
+    "yfrom": 2007,
+    "yto": 2013
+   },
+   "ids": [
+    "J037",
+    "J019",
+    "J046",
+    "J022",
+    "J044",
+    "J024",
+    "J017",
+    "J018",
+    "J003",
+    "J021",
+    "J002",
+    "J004",
+    "J016",
+    "J041",
+    "J006",
+    "J007",
+    "J009",
+    "J042",
+    "J015",
+    "J010",
+    "J001",
+    "J008",
+    "J012",
+    "J011"
+   ]
+  },
+  {
+   "name": "from 2020",
+   "params": {
+    "yfrom": 2020
+   },
+   "ids": [
+    "J049",
+    "J047",
+    "J048",
+    "J050",
+    "J036",
+    "J035",
+    "J034",
+    "J043",
+    "J033",
+    "J032",
+    "J031",
+    "J030"
+   ]
+  },
+  {
+   "name": "to 2005",
+   "params": {
+    "yto": 2005
+   },
+   "ids": [
+    "J027",
+    "J014",
+    "J013",
+    "J026",
+    "J025"
+   ]
+  },
+  {
+   "name": "year 2026",
+   "params": {
+    "yfrom": 2026,
+    "yto": 2026
+   },
+   "ids": [
+    "J049",
+    "J047",
+    "J048",
+    "J050"
+   ]
+  },
+  {
+   "name": "verified",
+   "params": {
+    "conf": [
+     "verified"
+    ]
+   },
+   "ids": [
+    "J047",
+    "J036",
+    "J035",
+    "J034",
+    "J033",
+    "J032",
+    "J031",
+    "J030",
+    "J045",
+    "J020",
+    "J005",
+    "J038",
+    "J039",
+    "J040",
+    "J037",
+    "J019",
+    "J044",
+    "J024",
+    "J018",
+    "J003",
+    "J021",
+    "J002",
+    "J016",
+    "J041",
+    "J006",
+    "J007",
+    "J042",
+    "J015",
+    "J001",
+    "J008",
+    "J011",
+    "J027",
+    "J014",
+    "J013",
+    "J026",
+    "J025"
+   ]
+  },
+  {
+   "name": "partially verified",
+   "params": {
+    "conf": [
+     "partially_verified"
+    ]
+   },
+   "ids": [
+    "J049",
+    "J048",
+    "J050",
+    "J029",
+    "J028",
+    "J023",
+    "J046",
+    "J022",
+    "J017",
+    "J004",
+    "J009",
+    "J010",
+    "J012"
+   ]
+  },
+  {
+   "name": "uncertain",
+   "params": {
+    "conf": [
+     "uncertain"
+    ]
+   },
+   "ids": [
+    "J043"
+   ]
+  },
+  {
+   "name": "verified + partial",
+   "params": {
+    "conf": [
+     "verified",
+     "partially_verified"
+    ]
+   },
+   "ids": [
+    "J049",
+    "J047",
+    "J048",
+    "J050",
+    "J036",
+    "J035",
+    "J034",
+    "J033",
+    "J032",
+    "J031",
+    "J030",
+    "J029",
+    "J045",
+    "J020",
+    "J028",
+    "J005",
+    "J038",
+    "J039",
+    "J040",
+    "J023",
+    "J037",
+    "J019",
+    "J046",
+    "J022",
+    "J044",
+    "J024",
+    "J017",
+    "J018",
+    "J003",
+    "J021",
+    "J002",
+    "J004",
+    "J016",
+    "J041",
+    "J006",
+    "J007",
+    "J009",
+    "J042",
+    "J015",
+    "J010",
+    "J001",
+    "J008",
+    "J012",
+    "J011",
+    "J027",
+    "J014",
+    "J013",
+    "J026",
+    "J025"
+   ]
+  },
+  {
+   "name": "kennedy+breyer 2008-2012",
+   "params": {
+    "judge": [
+     "anthony-kennedy",
+     "stephen-breyer"
+    ],
+    "yfrom": 2008,
+    "yto": 2012
+   },
+   "ids": [
+    "J017",
+    "J002",
+    "J016",
+    "J006",
+    "J007",
+    "J009",
+    "J015"
+   ]
+  },
+  {
+   "name": "trump + uncertain",
+   "params": {
+    "pres": [
+     "donald-trump"
+    ],
+    "conf": [
+     "uncertain"
+    ]
+   },
+   "ids": [
+    "J043"
+   ]
+  },
+  {
+   "name": "scotus + partial",
+   "params": {
+    "court": [
+     "scotus"
+    ],
+    "conf": [
+     "partially_verified"
+    ]
+   },
+   "ids": [
+    "J049",
+    "J048",
+    "J050",
+    "J029",
+    "J028",
+    "J023",
+    "J022",
+    "J017",
+    "J004",
+    "J009",
+    "J010",
+    "J012"
+   ]
+  },
+  {
+   "name": "clinton 2007-2012",
+   "params": {
+    "pres": [
+     "bill-clinton"
+    ],
+    "yfrom": 2007,
+    "yto": 2012
+   },
+   "ids": [
+    "J002",
+    "J041",
+    "J006",
+    "J007",
+    "J009",
+    "J001",
+    "J008",
+    "J012"
+   ]
+  },
+  {
+   "name": "search wikipedia",
+   "params": {
+    "q": "wikipedia"
+   },
+   "ids": [
+    "J040",
+    "J042"
+   ]
+  },
+  {
+   "name": "search amicus",
+   "params": {
+    "q": "amicus"
+   },
+   "ids": [
+    "J036",
+    "J034",
+    "J020",
+    "J023",
+    "J037",
+    "J021",
+    "J011"
+   ]
+  },
+  {
+   "name": "search amici",
+   "params": {
+    "q": "amici"
+   },
+   "ids": [
+    "J048",
+    "J021"
+   ]
+  },
+  {
+   "name": "search posner",
+   "params": {
+    "q": "posner"
+   },
+   "ids": [
+    "J038",
+    "J039",
+    "J040",
+    "J046"
+   ]
+  },
+  {
+   "name": "search heller",
+   "params": {
+    "q": "heller"
+   },
+   "ids": [
+    "J009",
+    "J010"
+   ]
+  },
+  {
+   "name": "search google",
+   "params": {
+    "q": "google"
+   },
+   "ids": [
+    "J031",
+    "J040",
+    "J024",
+    "J041",
+    "J008"
+   ]
+  },
+  {
+   "name": "search video game",
+   "params": {
+    "q": "video game"
+   },
+   "ids": [
+    "J003",
+    "J002"
+   ]
+  },
+  {
+   "name": "search 554 U.S. 570",
+   "params": {
+    "q": "554 U.S. 570"
+   },
+   "ids": [
+    "J009",
+    "J010"
+   ]
+  },
+  {
+   "name": "search hippocratic",
+   "params": {
+    "q": "hippocratic"
+   },
+   "ids": [
+    "J043"
+   ]
+  },
+  {
+   "name": "search covid",
+   "params": {
+    "q": "covid"
+   },
+   "ids": [
+    "J035"
+   ]
+  },
+  {
+   "name": "search pulverize",
+   "params": {
+    "q": "pulverize"
+   },
+   "ids": [
+    "J047"
+   ]
+  },
+  {
+   "name": "search kennedy",
+   "params": {
+    "q": "kennedy"
+   },
+   "ids": [
+    "J020",
+    "J037",
+    "J019",
+    "J017",
+    "J016",
+    "J015",
+    "J011",
+    "J014",
+    "J013"
+   ]
+  },
+  {
+   "name": "search WIKIPEDIA",
+   "params": {
+    "q": "WIKIPEDIA"
+   },
+   "ids": [
+    "J040",
+    "J042"
+   ]
+  },
+  {
+   "name": "search xyzzy",
+   "params": {
+    "q": "xyzzy"
+   },
+   "ids": []
+  },
+  {
+   "name": "search reagan",
+   "params": {
+    "q": "reagan"
+   },
+   "ids": []
+  },
+  {
+   "name": "search http",
+   "params": {
+    "q": "http"
+   },
+   "ids": []
+  },
+  {
+   "name": "kennedy + judge kennedy",
+   "params": {
+    "q": "kennedy",
+    "judge": [
+     "anthony-kennedy"
+    ]
+   },
+   "ids": [
+    "J020",
+    "J019",
+    "J017",
+    "J016",
+    "J015",
+    "J011",
+    "J014",
+    "J013"
+   ]
+  },
+  {
+   "name": "sort year-asc",
+   "params": {
+    "sort": "year-asc"
+   },
+   "ids": [
+    "J026",
+    "J025",
+    "J013",
+    "J014",
+    "J027",
+    "J001",
+    "J008",
+    "J012",
+    "J011",
+    "J006",
+    "J007",
+    "J009",
+    "J042",
+    "J015",
+    "J010",
+    "J041",
+    "J016",
+    "J003",
+    "J021",
+    "J002",
+    "J004",
+    "J024",
+    "J017",
+    "J018",
+    "J037",
+    "J019",
+    "J046",
+    "J022",
+    "J044",
+    "J039",
+    "J040",
+    "J023",
+    "J005",
+    "J038",
+    "J028",
+    "J045",
+    "J020",
+    "J029",
+    "J030",
+    "J031",
+    "J033",
+    "J032",
+    "J035",
+    "J034",
+    "J043",
+    "J036",
+    "J049",
+    "J047",
+    "J048",
+    "J050"
+   ]
+  },
+  {
+   "name": "sort judge-asc",
+   "params": {
+    "sort": "judge-asc"
+   },
+   "ids": [
+    "J003",
+    "J021",
+    "J024",
+    "J001",
+    "J008",
+    "J006",
+    "J007",
+    "J009",
+    "J002",
+    "J037",
+    "J005",
+    "J041",
+    "J042",
+    "J012",
+    "J045",
+    "J033",
+    "J035",
+    "J034",
+    "J049",
+    "J043",
+    "J030",
+    "J013",
+    "J014",
+    "J011",
+    "J015",
+    "J016",
+    "J017",
+    "J019",
+    "J020",
+    "J046",
+    "J039",
+    "J040",
+    "J038",
+    "J022",
+    "J023",
+    "J026",
+    "J027",
+    "J010",
+    "J018",
+    "J044",
+    "J028",
+    "J032",
+    "J047",
+    "J048",
+    "J050",
+    "J025",
+    "J004",
+    "J029",
+    "J031",
+    "J036"
+   ]
+  },
+  {
+   "name": "sort judge-desc",
+   "params": {
+    "sort": "judge-desc"
+   },
+   "ids": [
+    "J036",
+    "J031",
+    "J029",
+    "J004",
+    "J025",
+    "J050",
+    "J048",
+    "J047",
+    "J032",
+    "J028",
+    "J044",
+    "J018",
+    "J010",
+    "J027",
+    "J026",
+    "J023",
+    "J022",
+    "J038",
+    "J040",
+    "J039",
+    "J046",
+    "J020",
+    "J019",
+    "J017",
+    "J016",
+    "J015",
+    "J011",
+    "J014",
+    "J013",
+    "J030",
+    "J043",
+    "J049",
+    "J034",
+    "J035",
+    "J033",
+    "J045",
+    "J012",
+    "J042",
+    "J041",
+    "J005",
+    "J037",
+    "J002",
+    "J009",
+    "J007",
+    "J006",
+    "J008",
+    "J001",
+    "J024",
+    "J021",
+    "J003"
+   ]
+  },
+  {
+   "name": "filtered keeps sort",
+   "params": {
+    "judge": [
+     "anthony-kennedy"
+    ],
+    "sort": "year-asc"
+   },
+   "ids": [
+    "J013",
+    "J014",
+    "J011",
+    "J015",
+    "J016",
+    "J017",
+    "J019",
+    "J020"
+   ]
+  }
+ ]
+}

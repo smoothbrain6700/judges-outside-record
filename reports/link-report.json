@@ -1,0 +1,1471 @@
+{
+ "method": "curl, follow redirects, browser User-Agent, 10 s timeout, run 2026-12-06",
+ "summary": {
+  "total_urls": 97,
+  "ok_200": 83,
+  "blocked_403": 10,
+  "dead_404": 0,
+  "errors_not_404": 4
+ },
+ "results": [
+  {
+   "url": "https://www.supremecourt.gov/about/members_text.aspx",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J001",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J002",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J003",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J004",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J005",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J006",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J007",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J008",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J009",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J010",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J011",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J012",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J013",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J014",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J015",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J016",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J017",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J018",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J019",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J020",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J021",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J022",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J023",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J024",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J025",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J026",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J027",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J028",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J029",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J030",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J031",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J032",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J033",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J034",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J035",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J036",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J037",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J044",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J045",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J047",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J048",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J049",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J050",
+     "field": "appointed_by_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/05-908.ZD1.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J001",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://virginialawreview.org/wp-content/uploads/2020/12/1255.pdf",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J001",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J002",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J003",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J004",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J006",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J007",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J008",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J009",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J010",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J011",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J012",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J015",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J016",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J024",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J025",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J026",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J027",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-0",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/08-1448.ZD1.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J002",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/08-1448.ZO.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J002",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J003",
+     "field": "secondary_source_urls"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/08-1448.ZC.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J003",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/08-1448.ZD.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J004",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/pdf/14-7955.pdf",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J005",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.govinfo.gov/content/pkg/USREPORTS-576/pdf/USREPORTS-576-863.pdf",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J005",
+     "field": "secondary_source_urls"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/07-5439.ZC3.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J006",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2007/07-5439.pdf",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J007",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2006/06-84.pdf",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J008",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/07-290.ZD1.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J009",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/07-290.ZO.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J010",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/05-380.ZO.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J011",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/05-380.ZD.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J012",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/00-1187.ZO.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J013",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://journals.law.umn.edu/concomm/vol30/iss3/frightening-and-high-the-supreme-courts-crucial-mistake-about-sex-crime-statistics",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J013",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J014",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-7",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.propublica.org/article/supreme-court-errors-are-not-hard-to-find",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J013",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J015",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J017",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J019",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J021",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J022",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-4",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.nytimes.com/2017/03/06/us/politics/supreme-court-repeat-sex-offenders.html",
+   "status": "403",
+   "class": "blocked (403 to scripts)",
+   "used_in": [
+    {
+     "id": "J013",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-6",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/01-729.ZO.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J014",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.lexblog.com/2017/03/07/reviewing-the-ugly-backstory-of-scotus-dicta-on-sex-offender-recidivism/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J014",
+     "field": "secondary_source_urls"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/07-343.ZO.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J015",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/08-7412.ZO.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J016",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supremecourt/text/11-182",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J017",
+     "field": "primary_source_url"
+    },
+    {
+     "id": "J018",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supremecourt/text/12-307",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J019",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supremecourt/text/15-1194",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J020",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://virginialawreview.org/wp-content/uploads/2020/12/Larsen%5FBook.pdf",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J020",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J021",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J037",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-1",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/09-530.ZO.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J021",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://s2.smu.edu/jkobylka/SC%20Coverage/2014%20Term/Sept1.14-Facts.htm",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J021",
+     "field": "secondary_source_urls"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supremecourt/text/12-96",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J022",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.nationalmemo.com/fact-supreme-court-errors-arent-hard-find",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J022",
+     "field": "secondary_source_urls"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supremecourt/text/13-132",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J023",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supremecourt/text/10-1259",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J024",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/00-24.ZO.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J025",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/00-24.ZD.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J026",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supct/html/03-633.ZD1.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J027",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supremecourt/text/14-1373",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J028",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supremecourt/text/18-483",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J029",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supremecourt/text/20A66",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J030",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.nytimes.com/2020/10/29/us/politics/kavanaugh-vermont.html",
+   "status": "403",
+   "class": "blocked (403 to scripts)",
+   "used_in": [
+    {
+     "id": "J030",
+     "field": "secondary_source_urls"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supremecourt/text/20-197",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J031",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2021/21a244_c185.pdf",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J032",
+     "field": "primary_source_url"
+    },
+    {
+     "id": "J033",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.cnn.com/2022/01/11/politics/fact-check-sotomayor-mandate-covid-dinner-gorsuch/index.html",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J032",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J033",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-16",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://reason.com/volokh/2022/01/08/sloppy-arguments-over-covid-mandates-at-scotus/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J032",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J033",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-17",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.washingtonpost.com/politics/2022/01/08/sotomayors-false-claim-that-over-100000-children-are-serious-condition-with-covid/",
+   "status": "ERR92",
+   "class": "error (not 404; connection reset or TLS error, unverified)",
+   "used_in": [
+    {
+     "id": "J032",
+     "field": "secondary_source_urls"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supremecourt/text/20-1199",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J034",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.supremecourt.gov/DocketPDF/21/21-707/270629/20230707164948266_July%207%202023%20Letter%20to%20Clerk%20re%20Clarification%20of%20AAMC%20Brief%20in%20Nos.%2020-1199%20et%20al.pdf",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J034",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-23",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://reason.com/volokh/2023/07/06/ted-frank-on-justice-jacksons-dubious-claim-about-infant-mortality-among-black-americans/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J034",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-24",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.forbes.com/sites/theapothecary/2023/07/10/do-black-physicians-double-the-survival-odds-of-black-newborns/",
+   "status": "403",
+   "class": "blocked (403 to scripts)",
+   "used_in": [
+    {
+     "id": "J034",
+     "field": "secondary_source_urls"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supremecourt/text/22-592",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J035",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supremecourt/text/23-477",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J036",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.law.cornell.edu/supremecourt/text/11-697",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J037",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.techdirt.com/2014/10/28/supreme-court-succumbs-to-truthiness-leading-librarians-stephen-colbert-to-bicker/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J037",
+     "field": "secondary_source_urls"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fjc.gov/history/judges/posner-richard-allen",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J038",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J039",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J040",
+     "field": "appointed_by_source_url"
+    },
+    {
+     "id": "J046",
+     "field": "appointed_by_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://law.justia.com/cases/federal/appellate-courts/ca7/14-3316/14-3316-2015-08-19.html",
+   "status": "403",
+   "class": "blocked (403 to scripts)",
+   "used_in": [
+    {
+     "id": "J038",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.abajournal.com/news/article/posners_internet_research_in_inmates_gerd_suit_leads_to_sparring_in_7th_cir",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J038",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-19",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://law.stanford.edu/2015/09/14/posner-vs-hamilton-on-google-happy-judges/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J038",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-20",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://law.justia.com/cases/federal/appellate-courts/ca7/13-2115/13-2115-2014-03-18.html",
+   "status": "403",
+   "class": "blocked (403 to scripts)",
+   "used_in": [
+    {
+     "id": "J039",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.abajournal.com/news/article/posner_cites_in-chambers_donning_and_doffing_experiment_dissenter_is_startl",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J039",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-18",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://joshblackman.com/blog/2014/03/21/judicial-fact-finding-ron-amok-judge-posners-judicial-fashion-shows/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J039",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-21",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://heplerbroom.com/blog/get-in-that-chicken-suit-the-role-of-facts-outside-the-court-record-in-appellate-review/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J039",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "J046",
+     "field": "primary_source_url"
+    },
+    {
+     "id": "source-22",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://law.justia.com/cases/federal/appellate-courts/ca7/13-2899/13-2899-2014-04-14.html",
+   "status": "403",
+   "class": "blocked (403 to scripts)",
+   "used_in": [
+    {
+     "id": "J040",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fjc.gov/history/judges/chin-denny",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J041",
+     "field": "appointed_by_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://storage.courtlistener.com/pdf/2010/03/22/United_States_v._Bari.pdf",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J041",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.evidenceprofblog.com/2010/03/605us-v-bari-f3d-2010-wl-1006555ca2-ny2010/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J041",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-27",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fjc.gov/history/judges/colloton-steven-m",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J042",
+     "field": "appointed_by_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca8-07-02276/pdf/USCOURTS-ca8-07-02276-0.pdf",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J042",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://arstechnica.com/tech-policy/2008/09/appeals-court-smacks-down-judge-for-relying-on-wikipedia/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J042",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-26",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.fjc.gov/history/judges/kacsmaryk-matthew-joseph",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J043",
+     "field": "appointed_by_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://cases.justia.com/federal/district-courts/texas/txndce/2:2022cv00223/370067/137/0.pdf",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J043",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.washingtonpost.com/health/2023/04/13/abortion-pill-safety/",
+   "status": "ERR92",
+   "class": "error (not 404; connection reset or TLS error, unverified)",
+   "used_in": [
+    {
+     "id": "J043",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-25",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://newrepublic.com/post/171761/completely-bogus-study-heart-ruling-ban-abortion-pill",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J043",
+     "field": "secondary_source_urls"
+    }
+   ]
+  },
+  {
+   "url": "https://nymag.com/news/features/antonin-scalia-2013-10/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J044",
+     "field": "primary_source_url"
+    },
+    {
+     "id": "source-15",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.politico.com/blogs/media/2013/10/scalia-canceled-subscription-to-shrilly-liberal-washington-post-174423",
+   "status": "403",
+   "class": "blocked (403 to scripts)",
+   "used_in": [
+    {
+     "id": "J044",
+     "field": "secondary_source_urls"
+    }
+   ]
+  },
+  {
+   "url": "https://www.bbc.com/news/world-us-canada-39065535",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J045",
+     "field": "primary_source_url"
+    },
+    {
+     "id": "source-28",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-238_jiek.pdf",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J047",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://reason.com/2026/12/03/assault-weapon-myths-figured-prominently-in-the-scotus-arguments-about-ar-15-bans/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J047",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-29",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://wtop.com/national/2026/12/the-latest-supreme-court-will-hear-assault-weapons-ban-case/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J047",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-31",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.ammoland.com/2026/12/sotomayors-claim-that-ar-15s-pulverize-whatever-they-hit-falls-apart-under-scrutiny/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J047",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-32",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://reason.com/volokh/2026/12/02/factual-clarifications-in-khaya-v-cook-county/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J047",
+     "field": "secondary_source_urls"
+    },
+    {
+     "id": "source-30",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://scotus-analytics.com/arguments/2026/25-238/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J047",
+     "field": "secondary_source_urls"
+    }
+   ]
+  },
+  {
+   "url": "https://www.supremecourt.gov/opinions/25pdf/607us1r06_19m1.pdf",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J048",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.washingtonpost.com/investigations/interactive/2022/police-shootings-mental-health-calls/",
+   "status": "ERR92",
+   "class": "error (not 404; connection reset or TLS error, unverified)",
+   "used_in": [
+    {
+     "id": "J048",
+     "field": "secondary_source_urls"
+    }
+   ]
+  },
+  {
+   "url": "https://www.supremecourt.gov/opinions/25pdf/609us2r69_11o2.pdf",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J049",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.supremecourt.gov/opinions/25pdf/609us2r68_hgci.pdf",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "J050",
+     "field": "primary_source_url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.politico.com/news/2025/07/22/u-s-olympic-committee-transgender00468845",
+   "status": "403",
+   "class": "blocked (403 to scripts)",
+   "used_in": [
+    {
+     "id": "J050",
+     "field": "secondary_source_urls"
+    }
+   ]
+  },
+  {
+   "url": "https://scholarship.law.upenn.edu/penn_law_review/vol162/iss1/2/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "source-2",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.nytimes.com/2014/09/02/us/politics/the-dubious-sources-of-some-supreme-court-facts.html",
+   "status": "403",
+   "class": "blocked (403 to scripts)",
+   "used_in": [
+    {
+     "id": "source-3",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.propublica.org/article/legal-footnote-you-have-to-look-hard-to-see-the-supreme-court-correct-its-mistakes",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "source-5",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.nytimes.com/2007/01/29/technology/29wikipedia.html",
+   "status": "403",
+   "class": "blocked (403 to scripts)",
+   "used_in": [
+    {
+     "id": "source-8",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://digitalcommons.law.yale.edu/yjolt/vol12/iss1/1",
+   "status": "ERR60",
+   "class": "error (not 404; connection reset or TLS error, unverified)",
+   "used_in": [
+    {
+     "id": "source-9",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://scholarship.law.duke.edu/dlj/vol61/iss1/1/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "source-10",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.appellateacademy.org/wp-content/uploads/2023/01/2008_2009.pdf",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "source-11",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://chicagounbound.uchicago.edu/jls/vol29/iss2/10",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "source-12",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://www.abajournal.com/images/main_images/FO_478_FINAL_12_07_17.pdf",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "source-13",
+     "field": "url"
+    }
+   ]
+  },
+  {
+   "url": "https://scholarlycommons.law.emory.edu/elj-online/11/",
+   "status": "200",
+   "class": "ok",
+   "used_in": [
+    {
+     "id": "source-14",
+     "field": "url"
+    }
+   ]
+  }
+ ]
+}

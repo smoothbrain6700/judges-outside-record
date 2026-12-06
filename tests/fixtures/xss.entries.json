@@ -1,0 +1,86 @@
+[
+ {
+  "id": "X0",
+  "judge": "<img src=x onerror=\"window.__pwned=1\">",
+  "appointed_by": "<img src=x onerror=\"window.__pwned=1\">",
+  "appointed_by_source_url": "javascript:window.__pwned=1",
+  "court": "<img src=x onerror=\"window.__pwned=1\">",
+  "case_name": "<img src=x onerror=\"window.__pwned=1\">",
+  "citation": "<img src=x onerror=\"window.__pwned=1\">",
+  "year": 2000,
+  "context": "<img src=x onerror=\"window.__pwned=1\">",
+  "what_researched": "<img src=x onerror=\"window.__pwned=1\">",
+  "how_used": "<img src=x onerror=\"window.__pwned=1\">",
+  "quote": "<img src=x onerror=\"window.__pwned=1\">",
+  "primary_source_url": "javascript:window.__pwned=1",
+  "secondary_source_urls": [
+   "javascript:window.__pwned=1",
+   "https://example.test/ok"
+  ],
+  "confidence": "<img src=x onerror=\"window.__pwned=1\">",
+  "notes": "<img src=x onerror=\"window.__pwned=1\">"
+ },
+ {
+  "id": "X1",
+  "judge": "<script>window.__pwned=1</script>",
+  "appointed_by": "<script>window.__pwned=1</script>",
+  "appointed_by_source_url": "javascript:window.__pwned=1",
+  "court": "<script>window.__pwned=1</script>",
+  "case_name": "<script>window.__pwned=1</script>",
+  "citation": "<script>window.__pwned=1</script>",
+  "year": 2001,
+  "context": "<script>window.__pwned=1</script>",
+  "what_researched": "<script>window.__pwned=1</script>",
+  "how_used": "<script>window.__pwned=1</script>",
+  "quote": "<script>window.__pwned=1</script>",
+  "primary_source_url": "javascript:window.__pwned=1",
+  "secondary_source_urls": [
+   "javascript:window.__pwned=1",
+   "https://example.test/ok"
+  ],
+  "confidence": "<script>window.__pwned=1</script>",
+  "notes": "<script>window.__pwned=1</script>"
+ },
+ {
+  "id": "X2",
+  "judge": "\"><svg onload=\"window.__pwned=1\">",
+  "appointed_by": "\"><svg onload=\"window.__pwned=1\">",
+  "appointed_by_source_url": "javascript:window.__pwned=1",
+  "court": "\"><svg onload=\"window.__pwned=1\">",
+  "case_name": "\"><svg onload=\"window.__pwned=1\">",
+  "citation": "\"><svg onload=\"window.__pwned=1\">",
+  "year": 2002,
+  "context": "\"><svg onload=\"window.__pwned=1\">",
+  "what_researched": "\"><svg onload=\"window.__pwned=1\">",
+  "how_used": "\"><svg onload=\"window.__pwned=1\">",
+  "quote": "\"><svg onload=\"window.__pwned=1\">",
+  "primary_source_url": "javascript:window.__pwned=1",
+  "secondary_source_urls": [
+   "javascript:window.__pwned=1",
+   "https://example.test/ok"
+  ],
+  "confidence": "\"><svg onload=\"window.__pwned=1\">",
+  "notes": "\"><svg onload=\"window.__pwned=1\">"
+ },
+ {
+  "id": "X3",
+  "judge": "javascript:window.__pwned=1",
+  "appointed_by": "javascript:window.__pwned=1",
+  "appointed_by_source_url": "javascript:window.__pwned=1",
+  "court": "javascript:window.__pwned=1",
+  "case_name": "javascript:window.__pwned=1",
+  "citation": "javascript:window.__pwned=1",
+  "year": 2003,
+  "context": "javascript:window.__pwned=1",
+  "what_researched": "javascript:window.__pwned=1",
+  "how_used": "javascript:window.__pwned=1",
+  "quote": "javascript:window.__pwned=1",
+  "primary_source_url": "javascript:window.__pwned=1",
+  "secondary_source_urls": [
+   "javascript:window.__pwned=1",
+   "https://example.test/ok"
+  ],
+  "confidence": "javascript:window.__pwned=1",
+  "notes": "javascript:window.__pwned=1"
+ }
+]
