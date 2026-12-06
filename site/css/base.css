@@ -1,5 +1,5 @@
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-padding-top: 12px; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: var(--sticky-offset); }
 body { margin: 0; font: var(--fs-base)/var(--lh) var(--font); color: var(--text); background: var(--page); overflow-wrap: break-word; }
 h1, h2, p, ul { margin: 0; }
 ul { padding: 0; list-style: none; }
@@ -28,5 +28,6 @@ main { padding-bottom: 32px; }
 .site-footer { border-top: 1px solid var(--border); background: var(--surface); }
 .site-footer .wrap { padding-top: 12px; padding-bottom: 12px; color: var(--muted); font-size: var(--fs-small); }
 .site-footer a { display: inline-flex; align-items: center; min-height: var(--tap); }
+#results, .card { scroll-margin-top: var(--sticky-offset); }
 noscript p { max-width: var(--content-max); margin: 16px auto; padding: 0 var(--gap); }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }

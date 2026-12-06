@@ -36,5 +36,16 @@ export default {
     ],
   },
   footer: 'Data from public sources.',
+  charts: {
+    heading: 'At a glance',
+    barTitle: 'Entries per judge',
+    barDesc: 'A horizontal bar for each judge, sized by the number of entries. Color is the party of the president who appointed the judge to the court named on the entry.',
+    leanTitle: 'Entries by lean',
+    leanDesc: 'Share of entries, not distinct judges. Left-leaning means a Democratic appointing president; right-leaning means a Republican appointing president.',
+    leanCaption: "Lean is based on the appointing president's party.",
+    leanUnit: 'Counts are entries, not distinct judges.',
+    legendTitle: "Bar color is the appointing president's party",
+    undeterminedLegend: 'Party not determined',
+  },
   noscript: 'This list needs JavaScript to load. Please turn it on and reload.',
 };

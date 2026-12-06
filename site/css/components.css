@@ -91,3 +91,30 @@ input[type="checkbox"]:indeterminate::before { content: "–"; background: var(-
   .results { grid-area: results; }
   .btn--filters { display: none; }
 }
+
+.charts { max-width: var(--content-max); margin: 8px auto 20px; padding: 0 var(--gap); }
+.charts[hidden] { display: none; }
+.charts__heading { font-size: 22px; margin-bottom: 10px; }
+.chart { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: var(--pad); margin-bottom: 12px; }
+.chart__title { font-weight: 700; font-size: 18px; margin-bottom: 6px; }
+.chart__unit, .chart__caption { color: var(--muted); font-size: var(--fs-small); margin-top: 8px; }
+.chart-svg { display: block; width: 100%; height: auto; }
+.chart-label, .chart-count { font: 600 12px var(--font); fill: var(--text); }
+.chart-legend { display: flex; flex-wrap: wrap; gap: 10px 16px; margin: 0 0 12px; font-size: var(--fs-small); }
+.chart-legend__item, .chart-lean-item { display: flex; align-items: center; gap: 8px; min-height: 32px; }
+.chart-swatch { flex: none; width: 16px; height: 16px; border-radius: 3px; }
+.chart-fill--democrat, .chart-swatch.chart-fill--democrat { fill: var(--party-dem); background: var(--party-dem); }
+.chart-fill--republican, .chart-swatch.chart-fill--republican { fill: var(--party-rep); background: var(--party-rep); }
+.chart-fill--undetermined, .chart-swatch.chart-fill--undetermined { fill: var(--party-undetermined); background: var(--party-undetermined); }
+.chart-lean-body { display: grid; gap: 12px; justify-items: center; }
+.chart-svg--lean { width: min(220px, 100%); }
+.chart-lean-list { width: 100%; display: grid; gap: 4px; }
+@media (min-width: 600px) {
+  .chart-lean-body { grid-template-columns: 220px 1fr; align-items: center; justify-items: stretch; }
+}
+
+.bar-list { display: grid; gap: 10px; margin: 8px 0 0; }
+.bar-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto 12px; column-gap: 10px; row-gap: 3px; align-items: baseline; }
+.bar-name { font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
+.bar-count { font-weight: 700; font-variant-numeric: tabular-nums; }
+.bar-track { grid-column: 1 / -1; width: 100%; height: 12px; display: block; }

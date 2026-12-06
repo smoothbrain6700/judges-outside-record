@@ -8,6 +8,7 @@ Public URL (after publishing): https://smoothbrain6700.github.io/judges-outside-
 
 - Research files (never edited by this repo): `/workspace/research/judges_outside_record.json` and `judges_outside_record_sources.json` (set `DATA_SRC` to read them from somewhere else).
 - `data-src/public-overrides.json` holds the reader-facing note for each entry id (and the J047 citation label). `data-src/source-kinds.json` maps each source URL to `academic` or `press`.
+- `data-src/appointments.json` records, for each judge, the appointing president and the Federal Judicial Center (or Supreme Court) source used to confirm it, plus the party of each appointing president. The charts use the `appointed_by` field already on each entry, looked up against this map.
 - `npm run build` writes the public copies to `site/data/` (same file names), writes `reports/notes-diff.md` and `reports/notes-diff.json` (original note next to public note for every entry, with automated caveat checks), then validates the result.
 - `site/data/` is committed, so GitHub Pages needs nothing else.
 
@@ -30,6 +31,15 @@ Public URL (after publishing): https://smoothbrain6700.github.io/judges-outside-
 | `node scripts/validate-data.mjs [--strict] [entries.json [sources.json]]` | validator; `--strict` fails on warnings |
 | `scripts/check-links.sh urls.txt` | quick link pass (curl) |
 | `node scripts/scan-secrets.mjs` | secret and account-name scan over tree and history |
+
+## Charts
+
+The home page has two charts, built from the entries file at runtime (they cover the whole collection, not the current filters):
+
+- A horizontal bar chart of **entries per judge**, colored by the appointing president's party (blue Democratic, red Republican, gray if the party cannot be determined).
+- A donut of **left-leaning vs right-leaning** that counts **entries**, not distinct judges. The caption is: "Lean is based on the appointing president's party."
+
+A judge later elevated by a different president is counted by the appointer of the court named on that entry.
 
 ## Add a card field (config only)
 

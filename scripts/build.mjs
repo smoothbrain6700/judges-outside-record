@@ -70,6 +70,9 @@ fs.mkdirSync(SITE_DATA, { recursive: true });
 fs.mkdirSync(REPORTS_DIR, { recursive: true });
 fs.writeFileSync(path.join(SITE_DATA, ENTRIES_FILE), JSON.stringify(pub, null, 1) + '\n');
 fs.writeFileSync(path.join(SITE_DATA, SOURCES_FILE), JSON.stringify(pubSources, null, 1) + '\n');
+const apptSrc = path.join(DATA_SRC_DIR, 'appointments.json');
+if (fs.existsSync(apptSrc)) fs.copyFileSync(apptSrc, path.join(SITE_DATA, 'appointments.json'));
+
 
 fs.writeFileSync(path.join(REPORTS_DIR, 'notes-diff.json'), JSON.stringify(report, null, 1) + '\n');
 const md = ['# Notes: original vs public', '',

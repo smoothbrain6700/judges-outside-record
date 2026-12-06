@@ -3,6 +3,7 @@ import config from './config/site.config.js';
 import { loadJson } from './data/load.js';
 import { normalizeEntries, normalizeSources, summarizeWarnings } from './core/normalize.js';
 import { applyQuery, deriveFacets } from './core/engine.js';
+import { aggregateJudgeBars, aggregateLean } from './core/charts.js';
 import { defaultState, parseState, sanitizeState, serializeState } from './core/urlstate.js';
 import { fillTokens } from './core/text.js';
 import { applyContent } from './ui/dom.js';
@@ -11,6 +12,7 @@ import { createResults } from './ui/results.js';
 import { createFilters } from './ui/filters.js';
 import { createToolbar } from './ui/toolbar.js';
 import { renderLegend } from './ui/legend.js';
+import { renderCharts } from './ui/charts.js';
 
 const content = config.content;
 const $ = (id) => document.getElementById(id);
@@ -27,6 +29,10 @@ async function start() {
   applyContent(document, content);
   document.title = content.pageTitleHome;
   renderLegend($('legend'), config);
+  const fillIntro = (counts = {}) => {
+    $('intro-text').textContent = fillTokens(content.introText, { entryCount: counts.entryCount ?? '', sourceCount: counts.sourceCount ?? '' });
+  };
+  fillIntro();
   const results = createResults($('results'), {
     renderCard: (e) => renderCard(e, config),
     content,
@@ -40,12 +46,16 @@ async function start() {
   const [entriesRes, sourcesRes] = await Promise.all([loadJson(config.files.entries), wantsSources ? loadJson(config.files.sources) : Promise.resolve(null)]);
   if (!entriesRes.ok || !Array.isArray(entriesRes.data)) {
     results.error(fileLabel(config.files.entries));
+    const charts = $('charts');
+    if (charts) { charts.replaceChildren(); charts.hidden = true; }
     return;
   }
   const { entries, warnings } = normalizeEntries(entriesRes.data, config);
   logWarnings(warnings);
   const sourceCount = sourcesRes?.ok && Array.isArray(sourcesRes.data) ? normalizeSources(sourcesRes.data, config).sources.length : '';
-  $('intro-text').textContent = fillTokens(content.introText, { entryCount: entries.length, sourceCount });
+  fillIntro({ entryCount: entries.length, sourceCount });
+  const charts = $('charts');
+  if (charts) renderCharts(charts, { bars: aggregateJudgeBars(entries, config.party), lean: aggregateLean(entries, config.party), config });
 
   const facets = deriveFacets(entries, config);
   const defaults = defaultState(config);

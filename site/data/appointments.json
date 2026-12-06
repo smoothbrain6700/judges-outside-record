@@ -1,0 +1,121 @@
+{
+  "_comment": "Appointing president for each judge, from the Federal Judicial Center biographical directory (or the Supreme Court's members list, which matches the FJC). Party is the party of that appointing president, not the judge's own affiliation. A judge later elevated by a different president is counted by the appointer of the court named on the entry. Never guess: a president missing from `presidents` is treated as undetermined.",
+  "partySource": {
+    "title": "USA.gov, Presidents of the United States; party of each president is a matter of public record",
+    "url": "https://www.usa.gov/presidents"
+  },
+  "presidents": {
+    "Gerald Ford": { "party": "republican", "partyLabel": "Republican" },
+    "Ronald Reagan": { "party": "republican", "partyLabel": "Republican" },
+    "George H. W. Bush": { "party": "republican", "partyLabel": "Republican" },
+    "Bill Clinton": { "party": "democrat", "partyLabel": "Democratic" },
+    "George W. Bush": { "party": "republican", "partyLabel": "Republican" },
+    "Barack Obama": { "party": "democrat", "partyLabel": "Democratic" },
+    "Donald Trump": { "party": "republican", "partyLabel": "Republican" },
+    "Joe Biden": { "party": "democrat", "partyLabel": "Democratic" }
+  },
+  "judges": {
+    "John Paul Stevens": {
+      "appointedBy": "Gerald Ford",
+      "courtOnEntries": "U.S. Supreme Court",
+      "sourceUrl": "https://www.fjc.gov/history/judges/stevens-john-paul",
+      "source": "Federal Judicial Center, Biographical Directory of Federal Judges"
+    },
+    "Anthony Kennedy": {
+      "appointedBy": "Ronald Reagan",
+      "courtOnEntries": "U.S. Supreme Court",
+      "sourceUrl": "https://www.fjc.gov/history/judges/kennedy-anthony-mcLeod",
+      "source": "Federal Judicial Center, Biographical Directory of Federal Judges",
+      "note": "Earlier nominated to the Ninth Circuit by Gerald Ford (1975). Every entry here is from his Supreme Court service, so the count uses Reagan."
+    },
+    "Antonin Scalia": {
+      "appointedBy": "Ronald Reagan",
+      "courtOnEntries": "U.S. Supreme Court",
+      "sourceUrl": "https://www.fjc.gov/history/judges/scalia-antonin",
+      "source": "Federal Judicial Center, Biographical Directory of Federal Judges"
+    },
+    "Richard A. Posner": {
+      "appointedBy": "Ronald Reagan",
+      "courtOnEntries": "U.S. Court of Appeals for the 7th Circuit",
+      "sourceUrl": "https://www.fjc.gov/history/judges/posner-richard-allen",
+      "source": "Federal Judicial Center, Biographical Directory of Federal Judges"
+    },
+    "Clarence Thomas": {
+      "appointedBy": "George H. W. Bush",
+      "courtOnEntries": "U.S. Supreme Court",
+      "sourceUrl": "https://www.fjc.gov/history/judges/thomas-clarence",
+      "source": "Federal Judicial Center, Biographical Directory of Federal Judges"
+    },
+    "Ruth Bader Ginsburg": {
+      "appointedBy": "Bill Clinton",
+      "courtOnEntries": "U.S. Supreme Court",
+      "sourceUrl": "https://www.fjc.gov/history/judges/ginsburg-ruth-bader",
+      "source": "Federal Judicial Center, Biographical Directory of Federal Judges",
+      "note": "Earlier nominated to the D.C. Circuit by Jimmy Carter. Every entry here is from her Supreme Court service, so the count uses Clinton."
+    },
+    "Stephen Breyer": {
+      "appointedBy": "Bill Clinton",
+      "courtOnEntries": "U.S. Supreme Court",
+      "sourceUrl": "https://www.fjc.gov/history/judges/breyer-stephen-gerald",
+      "source": "Federal Judicial Center, Biographical Directory of Federal Judges",
+      "note": "Earlier nominated to the First Circuit by Jimmy Carter (1980). Every entry here is from his Supreme Court service, so the count uses Clinton."
+    },
+    "Denny Chin": {
+      "appointedBy": "Bill Clinton",
+      "courtOnEntries": "U.S. District Court for the Southern District of New York (affirmed by 2d Cir.)",
+      "sourceUrl": "https://www.fjc.gov/history/judges/chin-denny",
+      "source": "Federal Judicial Center, Biographical Directory of Federal Judges",
+      "note": "Later nominated to the Second Circuit by Barack Obama (2009). The entry here is a Southern District of New York hearing, so the count uses Clinton."
+    },
+    "John G. Roberts Jr.": {
+      "appointedBy": "George W. Bush",
+      "courtOnEntries": "U.S. Supreme Court",
+      "sourceUrl": "https://www.fjc.gov/history/judges/roberts-john-g-jr",
+      "source": "Federal Judicial Center, Biographical Directory of Federal Judges"
+    },
+    "Samuel Alito": {
+      "appointedBy": "George W. Bush",
+      "courtOnEntries": "U.S. Supreme Court",
+      "sourceUrl": "https://www.fjc.gov/history/judges/alito-samuel-a-jr",
+      "source": "Federal Judicial Center, Biographical Directory of Federal Judges"
+    },
+    "Steven M. Colloton": {
+      "appointedBy": "George W. Bush",
+      "courtOnEntries": "U.S. Court of Appeals for the 8th Circuit",
+      "sourceUrl": "https://www.fjc.gov/history/judges/colloton-steven-m",
+      "source": "Federal Judicial Center, Biographical Directory of Federal Judges"
+    },
+    "Sonia Sotomayor": {
+      "appointedBy": "Barack Obama",
+      "courtOnEntries": "U.S. Supreme Court",
+      "sourceUrl": "https://www.fjc.gov/history/judges/sotomayor-sonia",
+      "source": "Federal Judicial Center, Biographical Directory of Federal Judges",
+      "note": "Earlier nominated to the Southern District of New York by George H. W. Bush (1991) and to the Second Circuit by Bill Clinton (1997). Every entry here is from her Supreme Court service, so the count uses Obama."
+    },
+    "Neil Gorsuch": {
+      "appointedBy": "Donald Trump",
+      "courtOnEntries": "U.S. Supreme Court",
+      "sourceUrl": "https://www.fjc.gov/history/judges/gorsuch-neil-m",
+      "source": "Federal Judicial Center, Biographical Directory of Federal Judges"
+    },
+    "Brett Kavanaugh": {
+      "appointedBy": "Donald Trump",
+      "courtOnEntries": "U.S. Supreme Court",
+      "sourceUrl": "https://www.fjc.gov/history/judges/kavanaugh-brett-m",
+      "source": "Federal Judicial Center, Biographical Directory of Federal Judges"
+    },
+    "Matthew J. Kacsmaryk": {
+      "appointedBy": "Donald Trump",
+      "courtOnEntries": "U.S. District Court for the Northern District of Texas",
+      "sourceUrl": "https://www.fjc.gov/history/judges/kacsmaryk-matthew-joseph",
+      "source": "Federal Judicial Center, Biographical Directory of Federal Judges"
+    },
+    "Ketanji Brown Jackson": {
+      "appointedBy": "Joe Biden",
+      "courtOnEntries": "U.S. Supreme Court",
+      "sourceUrl": "https://www.fjc.gov/history/judges/jackson-ketanji-brown",
+      "source": "Federal Judicial Center, Biographical Directory of Federal Judges",
+      "note": "Earlier nominated to the District of Columbia district court by Barack Obama (2013) and to the D.C. Circuit by Joseph R. Biden (2021). Every entry here is from her Supreme Court service, so the count uses Biden."
+    }
+  }
+}

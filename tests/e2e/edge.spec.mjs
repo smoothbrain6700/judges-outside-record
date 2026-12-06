@@ -55,6 +55,10 @@ test('load failures show the error panel; other page still works', async ({ page
   await expect(page.getByTestId('load-error')).toContainText('judges_outside_record.json');
   await expect(page.getByRole('button', { name: 'Retry' })).toBeVisible();
   await expect(page.locator('h1')).toBeVisible();
+  const intro = (await page.locator('#intro-text').innerText()).trim();
+  expect(intro.length, 'intro should render even when entries fail to load').toBeGreaterThan(20);
+  expect(intro.toLowerCase()).toContain('documented');
+  await expect(page.getByTestId('charts')).toBeHidden();
   await route(page, { entries: '{"not":"array"}' });
   await page.reload();
   await expect(page.getByTestId('load-error')).toBeVisible();

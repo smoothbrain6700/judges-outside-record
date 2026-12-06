@@ -29,5 +29,13 @@
   --amicus-bg: #efe8fb;
   --amicus-edge: #6d3fc0;
   --uncertain-edge: #c53030;
+  --party-dem: #1d4f91;
+  --party-rep: #9b1c1c;
+  --party-undetermined: #6b7280;
+  --sticky-offset: 12px;
 }
+@media (max-width: 899px) {
+  :root { --sticky-offset: 160px; }
+}
+
 @media (min-width: 600px) { :root { --pad: 20px; } }
