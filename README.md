@@ -8,7 +8,7 @@ Public URL (after publishing): https://smoothbrain6700.github.io/judges-outside-
 
 - Research files (never edited by this repo): `/workspace/research/judges_outside_record.json` and `judges_outside_record_sources.json` (set `DATA_SRC` to read them from somewhere else).
 - `data-src/public-overrides.json` holds the reader-facing note for each entry id (and the J047 citation label). `data-src/source-kinds.json` maps each source URL to `academic` or `press`.
-- `data-src/appointments.json` records, for each judge, the appointing president and the Federal Judicial Center (or Supreme Court) source used to confirm it, plus the party of each appointing president. The charts use the `appointed_by` field already on each entry, looked up against this map.
+- `data-src/appointments.json` is documentation and source data: for each judge, the appointing president, the Federal Judicial Center (or Supreme Court) URL used to confirm it, and the party of each appointing president. The build copies it to `site/data/`. The charts do not read this file at runtime. Party colors and the president-to-party map used at runtime live in `site/js/config/party.config.js`, keyed by the `appointed_by` field already on each entry.
 - `npm run build` writes the public copies to `site/data/` (same file names), writes `reports/notes-diff.md` and `reports/notes-diff.json` (original note next to public note for every entry, with automated caveat checks), then validates the result.
 - `site/data/` is committed, so GitHub Pages needs nothing else.
 

@@ -46,6 +46,36 @@ test('both charts render, match the data, and leave no console errors', async ({
   expect(fills[0]).not.toBe(fills[1]);
   expect(fills.length).toBeGreaterThan(10);
 
+  const fontSizes = await page.locator('.chart-legend__item, .chart__unit, .chart__caption').evaluateAll((els) => els.map((el) => parseFloat(getComputedStyle(el).fontSize)));
+  expect(fontSizes.length).toBeGreaterThan(0);
+  expect(Math.min(...fontSizes), `font sizes ${fontSizes}`).toBeGreaterThanOrEqual(16);
+
+  const align = await page.evaluate(() => {
+    const chart = document.querySelector('.chart');
+    const list = document.querySelector('.bar-list');
+    const card = document.querySelector('[data-testid=entry-card]');
+    const cs = getComputedStyle(chart);
+    const ls = getComputedStyle(list);
+    const c = chart.getBoundingClientRect();
+    const k = card.getBoundingClientRect();
+    return {
+      figureMargin: { top: cs.marginTop, right: cs.marginRight, left: cs.marginLeft },
+      listPaddingLeft: ls.paddingLeft,
+      chartLeft: c.left, chartRight: c.right,
+      cardLeft: k.left, cardRight: k.right,
+      width: window.innerWidth,
+    };
+  });
+  expect(parseFloat(align.figureMargin.left)).toBe(0);
+  expect(parseFloat(align.figureMargin.right)).toBe(0);
+  expect(parseFloat(align.figureMargin.top)).toBe(0);
+  expect(parseFloat(align.listPaddingLeft)).toBe(0);
+  // At 390 the chart boxes share the card column. On desktop the cards sit in the sidebar layout, so only the 40px gutters are checked there.
+  if (align.width <= 400) {
+    expect(Math.abs(align.chartLeft - align.cardLeft)).toBeLessThanOrEqual(1);
+    expect(Math.abs(align.chartRight - align.cardRight)).toBeLessThanOrEqual(1);
+  }
+
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
   expect(errors).toEqual([]);
 });
